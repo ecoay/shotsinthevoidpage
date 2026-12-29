@@ -33,7 +33,7 @@ function badge(i) {
 $('#badges').onclick = e => { const b = e.target.closest('button'); if (b) { badge(+b.dataset.i); $('#badges').querySelector(`[data-i="${b.dataset.i}"]`).focus({ preventScroll: true }); } };
 $('#film').innerHTML = FILM.map(([f, t, s]) => `<a href="#w-${s}" data-page="${s}"><img src="art/old/${f}.webp" alt="" loading="lazy">${esc(t)}</a>`).join('');
 /* One design at a time, one picture for each step */
-const DESIGNS = ['vatkin', 'half-pthylane', 'pthylane', 'sethari', 'siart', 'terran', 'alherain', 'synth', 'draveth', 'vorlune', 'grenk', 'kelrin', 'thessari', 'braxil', 'velari', 'voruk', 'ornix', 'kethra', 'lyrae', 'demo'];
+const DESIGNS = ['vatkin', 'half-pthylane', 'pthylane', 'sethari', 'siart', 'terran', 'alherain', 'synth', 'draveth', 'vorlune', 'grenk', 'kelrin', 'thessari', 'braxil', 'velari', 'voruk', 'ornix', 'kethra', 'lyrae'];
 let shown = 'vatkin';
 function design(slug) {
   const have = DESIGNS.filter(s => page(s)?.gallery?.length); if (!have.length) return $('#designs').hidden = true;
