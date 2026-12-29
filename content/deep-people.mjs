@@ -646,7 +646,9 @@ It’s not the most exciting job, until you’re the somebody else. [Sarge] is t
 A Scout sees it first, tells everyone quietly, and has usually dealt with it by the time that they’ve finished asking where. [Lamar], [Selee] and [oomi Prime] are Scouts.` },
 'Saboteur': { open: `Bleeding, poison and patience. A Saboteur doesn’t win the fight. They were there earlier, and they’ve already won it. You’re only finding out now.
 
-[Sanguina], [Kyv] and [Broc] are Saboteurs.`, drop: ['Older names'], after: `## Older names
+[Sanguina], [Kyv] and [Broc] are Saboteurs.
+
+{{art/g/sanguina-1.webp|[Sanguina]: bleeding, then poison}} {{art/g/kyv-2.webp|[Kyv]: fast, close, and on to the next}} {{art/g/broc-1.webp|[Broc]: chemistry}}`, drop: ['Older names'], after: `## Older names
 In the original game the nearest thing was the [Scavenger Type]. For a while in between, the class was called Fixer.` },
 'Engineer': { open: `Drones, turrets, and anything that stops people moving. An Engineer looks at a battlefield and sees a room that’s been badly laid out.
 

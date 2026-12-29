@@ -4,8 +4,10 @@ import { esc } from './wiki-core.js';
 const $ = s => document.querySelector(s), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const CREW = ['sarge', 'briggs', 'lamar', 'nurse-alex', 'sanguina', 'uncle-x', 'varduc', 'saro', 'gowry', 'kyv', 'undara', 'ayana'];
-const CLEARING = ['selee', 'demo', 'dink', 'donk'];
-const LINES = { selee: 'One target. One shot.', demo: 'Let me swing first.', dink: 'Every lock has a flaw.', donk: 'Takes the loud option.', sarge: 'Spent half his life shouting through a locked door.', briggs: 'Flies the drones. Has a backup hat.', lamar: 'Longest shot on the crew. Busy on Thursdays.', 'nurse-alex': 'Will patch you up and ask if you ate.', sanguina: 'Leaves knives behind on purpose.', 'uncle-x': 'Says the third rib is crooked. He’s right.', varduc: 'Speaks for the people nobody wanted.', saro: 'Would like the cats saved too.', gowry: 'Twelve pockets, one white eye.', kyv: 'Was a slave in the mines. Isn’t now.', undara: 'Efficiency is mercy.', ayana: 'Writes down what really happened.' };
+const CLEARING = ['selee', 'demo', 'broc', 'dink', 'donk'];
+const LINES = { selee: 'One target. One shot.', demo: 'Let me swing first.', broc: 'Do not let him near the chemicals.', dink: 'Every lock has a flaw.', donk: 'Takes the loud option.', sarge: 'Spent half his life shouting through a locked door.', briggs: 'Flies the drones. Has a backup hat.', lamar: 'Longest shot on the crew. Busy on Thursdays.', 'nurse-alex': 'Will patch you up and ask if you ate.', sanguina: 'Leaves knives behind on purpose.', 'uncle-x': 'Says the third rib is crooked. He’s right.', varduc: 'Speaks for the people nobody wanted.', saro: 'Would like the cats saved too.', gowry: 'Twelve pockets, one white eye.', kyv: 'Was a slave in the mines. Isn’t now.', undara: 'Efficiency is mercy.', ayana: 'Writes down what really happened.' };
+/** Who plays each class today, shown with the old badges. */
+const TODAY = { saboteur: ['sanguina', 'kyv', 'broc'], symbologist: ['saro'], psionic: ['gowry', 'voori-sub'], combatant: ['demo', 'ayana'], enforcer: ['sarge'] };
 /** Old badge to today’s class. This is the only place the pairing is set. */
 const BADGES = [
   { page: 'scavenger-type', name: 'Scavenger Type', art: 'scavenger', now: ['saboteur'], say: 'Two pistols, a switchblade and whatever was in your pockets.' },
@@ -28,12 +30,13 @@ function badge(i) {
   const list = cs.length === 1
     ? `<h3>${esc(cs[0].title)}</h3><ul>${moves(cs[0]).map(m => `<li><strong>${esc(m[1])}</strong>: ${esc(m[2])}</li>`).join('')}</ul>`
     : `<h3>One of ${['none', 'one', 'two', 'three', 'four'][cs.length]} new fighters</h3><ul>${cs.map(c => `<li><strong>${esc(c.title)}</strong>: ${esc(c.body.split(/\.\s/)[0].replace(/[[\]]/g, '').toLowerCase().replace(/\.$/, ''))}<br><span class="hint">${esc(moves(c).map(m => m[1]).join(', '))}</span></li>`).join('')}</ul>`;
-  $('#match').innerHTML = `<p>${esc(b.say)}</p><p class="hint">Today you would play</p>${list}<p class="see">${cs.map(c => link(c.slug, cs.length === 1 ? `Read about the ${c.title}` : c.title)).join('')}${link(b.page, `${b.name}, as it was`)}</p>`;
+  const faces = b.now.flatMap(c => TODAY[c] || []).map(page).filter(p => p?.image).map(p => `<a href="#w-${p.slug}" data-page="${p.slug}"><img src="${esc(p.image)}" alt="" loading="lazy">${esc(p.title)}</a>`).join('');
+  $('#match').innerHTML = `<p>${esc(b.say)}</p><p class="hint">Today you would play</p>${list}<div class="today">${faces}</div><p class="see">${cs.map(c => link(c.slug, cs.length === 1 ? `Read about the ${c.title}` : c.title)).join('')}${link(b.page, `${b.name}, as it was`)}</p>`;
 }
 $('#badges').onclick = e => { const b = e.target.closest('button'); if (b) { badge(+b.dataset.i); $('#badges').querySelector(`[data-i="${b.dataset.i}"]`).focus({ preventScroll: true }); } };
 $('#film').innerHTML = FILM.map(([f, t, s]) => `<a href="#w-${s}" data-page="${s}"><img src="art/old/${f}.webp" alt="" loading="lazy">${esc(t)}</a>`).join('');
 /* One design at a time, one picture for each step */
-const DESIGNS = ['vatkin', 'half-pthylane', 'pthylane', 'sethari', 'siart', 'terran', 'alherain', 'synth', 'human', 'draveth', 'vorlune', 'grenk', 'kelrin', 'thessari', 'braxil', 'velari', 'voruk', 'ornix', 'kethra', 'lyrae'];
+const DESIGNS = ['vatkin', 'half-pthylane', 'pthylane', 'sethari', 'siart', 'terran', 'alherain', 'synth', 'human', 'saboteur', 'draveth', 'vorlune', 'grenk', 'kelrin', 'thessari', 'braxil', 'velari', 'voruk', 'ornix', 'kethra', 'lyrae'];
 let shown = 'vatkin';
 function design(slug) {
   const have = DESIGNS.filter(s => page(s)?.gallery?.length); if (!have.length) return $('#designs').hidden = true;

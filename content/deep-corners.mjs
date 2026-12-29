@@ -254,7 +254,10 @@ It’s about how the end of the world mostly feels like a Tuesday.` },
 
 You could play one if you liked money, corners, and being somewhere else when it was noticed. A Scavenger came in after everybody else had finished fighting, and left with more than any of them.
 
-Today, look at the [Saboteur]. The coins have gone. The patience is still there.` },
+Today, look at the [Saboteur]. The coins have gone. The patience is still there.
+
+## Who they became
+{{art/g/sanguina-1.webp|[Sanguina]}} {{art/g/kyv-2.webp|[Kyv]}} {{art/g/broc-1.webp|[Broc]}}` },
 'Symbology': { open: `A tattoo machine, a strand of DNA and black tribal marks, on a gray shield. In [Wayward Souls], from 2002 to 2011, this was the class nobody else’s game had.
 
 There were no wizards in this universe, and there still aren’t. There was ink. A Symbologist wrote on people, and the writing changed them. It’s said to have begun with [House of Tonuu|Master Tonuu], who had very few scruples and a great deal of patience.

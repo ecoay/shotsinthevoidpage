@@ -626,6 +626,7 @@ const lose = (t, ...gone) => { const p = page(t); p.aliases = (p.aliases || []).
 lose('Pthylane', 'Phylon'); lose('Half-Pthylane', 'Half-Phylon', 'Half Phylon'); lose('Alorian', 'Alherain', 'Al-Harain'); lose('Pange Alpha', 'New Pange', 'New Pangaea'); lose('Demo', 'Nicodemus');
 page('Phylon-H').aliases = ['Half-Phylon', 'Half Phylon']; page('Vatkin').aliases = ['Vatkins']; page('The first Nicodemus').aliases = ['Nicodemus'];
 page('2057').aliases = [...(page('2057').aliases || []), 'Martial law'];
+page('Broc').image = 'art/p-broc.webp'; page('voori Sub').image = 'art/p-voori-sub.webp'; page('Saboteur').image = 'art/p-sanguina.webp';
 page('Human').image = 'art/p-human.webp';
 page('Human').facts.push(['Height', 'Any'], ['Descended from', '[Terran] settlers and the people already on [Earth]'], ['At Varduc’s court', '[Saro]'], ['Seat on the council', 'None'], ['Playable', 'Yes']);
 page('Half-Pthylane').facts.push(['Descended from', '[Pthylane] and [human] parents'], ['Born', 'Off Earth, all of them'], ['At Varduc’s court', '[Varduc] and [Undara]'], ['Seat on the council', 'None of their own'], ['Playable', 'Yes']);

@@ -1034,6 +1034,11 @@ export default {
  ],
  "sanguina": [
   [
+   "art/g/sanguina-2.webp",
+   "Full figure, made for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
    "art/g/sanguina-1.webp",
    "Character sheet",
    "New generation, game art"
@@ -1197,6 +1202,21 @@ export default {
    "art/old/rogues.webp",
    "The rogue classes: Nomad, left, and Scavenger",
    "From the original game"
+  ],
+  [
+   "art/g/sanguina-1.webp",
+   "Sanguina, a Saboteur today",
+   "New generation, game art"
+  ],
+  [
+   "art/g/kyv-2.webp",
+   "Kyv, a Saboteur today",
+   "New generation, game art"
+  ],
+  [
+   "art/g/broc-1.webp",
+   "Broc, a Saboteur today",
+   "New generation, game art"
   ]
  ],
  "gobo": [
@@ -1213,6 +1233,16 @@ export default {
  ],
  "saboteur": [
   [
+   "art/g/scavenger-type-1.webp",
+   "The Scavenger, the original rogue",
+   "Second generation, 3D model"
+  ],
+  [
+   "art/g/scavenger-type-2.webp",
+   "The Scavenger, close up",
+   "Second generation, 3D model"
+  ],
+  [
    "art/old/scavenger.webp",
    "The Scavenger Type badge",
    "From the original game"
@@ -1221,6 +1251,16 @@ export default {
    "art/old/rogues.webp",
    "The rogue classes",
    "From the original game"
+  ],
+  [
+   "art/g/sanguina-2.webp",
+   "Sanguina, full figure for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/kyv-1.webp",
+   "Kyv, full figure for the 3D model",
+   "New generation, 3D model"
   ],
   [
    "art/g/sanguina-1.webp",

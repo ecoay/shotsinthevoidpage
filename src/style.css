@@ -38,6 +38,7 @@ clip-path:polygon(evenodd,var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100%
 .right .stick{justify-content:flex-end}
 .pane{width:min(30rem,100%);padding:34px 34px 28px}
 .pane p{margin:.85em 0 0}.pane img{height:auto;width:calc(100% + 68px);max-width:none;margin:-34px -34px 26px;aspect-ratio:16/8.4;object-fit:cover;mask:linear-gradient(#000 72%,transparent)}
+.today{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.today a{width:112px;color:var(--gate);font-size:.97rem}.today img{display:block;width:112px;height:112px;object-fit:cover;object-position:top;margin-bottom:6px}.today a:hover{text-decoration:underline}
 .see{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:20px!important}
 .see a,.w{color:var(--gate);text-decoration:underline;text-decoration-color:rgba(63,224,208,.4);text-underline-offset:.22em;text-decoration-thickness:1px}
 .see a:hover,.w:hover{text-decoration-color:currentColor}
