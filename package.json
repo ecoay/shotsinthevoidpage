@@ -1,0 +1,21 @@
+{
+  "name": "shots-in-the-void-site",
+  "version": "1.0.0",
+  "description": "Shots in the Void website and wiki",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "preview": "npm run build && node server.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/anybody": "^6.0.1",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true,
+  "type": "module"
+}

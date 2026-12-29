@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shots in the Void</title>
+<meta name="claude:search" content="The Shots in the Void game website, set in a moving 3D solar system on black. Scrolling flies from the Sun past Earth, the Ark and Saturn, through a warpgate to Pange Alpha. Below are the characters, the games Carry On, We Were Never Cargo, Mostly Habitable and New Tennessee, the open world they are paying for, the old Wayward Souls class badges, and a linked wiki where bracketed words become pages.">
+<meta name="description" content="Earth has a date. Follow the way out of the solar system, meet the people on it, and read or add to the wiki.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="art/icon.png">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#wiki">Skip to the wiki</a>
+<canvas id="space" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+
+<header class="bar cut">
+  <a class="name" href="#top"><img src="art/logo-small.webp" alt="Shots in the Void, back to the top" width="320" height="160"></a>
+  <nav aria-label="Main">
+    <a href="#way-out">The way out</a><a href="#people">People</a><a href="#games">Games</a><a href="#wayward-souls">Wayward Souls</a><a href="#wiki">Wiki</a>
+  </nav>
+  <button id="motion" type="button">Pause motion</button>
+</header>
+
+<main>
+  <section class="shot hero" id="top" data-shot="hero"><div class="stick">
+    <div class="open">
+      <h1><img src="art/logo.webp" alt="Shots in the Void" width="1600" height="800" fetchpriority="high"></h1>
+      <p class="say">“All those years I thought someone was holding it shut. I’d been firing shots in the void.” <cite>Sarge</cite></p>
+      <p class="go"><a class="btn cut" href="#way-out">Follow the way out</a><a class="btn quiet cut" href="#wiki">Open the wiki</a></p>
+    </div>
+  </div></section>
+
+  <section class="shot right" id="way-out" data-shot="sun"><div class="stick"><article class="pane cut" data-bend>
+    <h2>One hundred and eighteen degrees</h2>
+    <p>Nobody goes out without a second skin. Every morning you hold yours up to a lamp and look for pinholes. Good patches are hard to find, and the bad ones fall off around noon.</p>
+    <p>Some people have stopped wearing one. They sit by the fence and tell you the sun isn’t angry.</p>
+    <p class="see"><a data-page="second-skin" href="#w-second-skin">Second skin</a><a data-page="burnt-one" href="#w-burnt-one">Burnt Ones</a></p>
+  </article></div></section>
+
+  <section class="shot left" data-shot="earth"><div class="stick"><article class="pane cut" data-bend>
+    <img src="art/secret.webp" alt="Officials in a dark room looking at a projection of the Earth" width="960" height="540" loading="lazy">
+    <h2>2052: they knew</h2>
+    <p>Every government with a telescope saw the same thing coming. They checked it, agreed on it, and told everyone else the instruments were wrong.</p>
+    <p class="see"><a data-page="2052" href="#w-2052">2052</a><a data-page="extinction-event" href="#w-extinction-event">The extinction event</a><a data-page="earth" href="#w-earth">Earth</a></p>
+  </article></div></section>
+
+  <section class="shot right" data-shot="ark"><div class="stick"><article class="pane cut" data-bend>
+    <h2>2057: a bed, three meals and a seat</h2>
+    <p>By now Jay Linden has put the files up in full, and there is no pretending left, only building. Work on an Ark and you get a place on it. The form asks for an emergency contact. You leave it blank.</p>
+    <p class="see"><a data-page="ark" href="#w-ark">The Ark</a><a data-page="jay-linden" href="#w-jay-linden">Jay Linden</a><a data-page="the-leak" href="#w-the-leak">The leak</a></p>
+  </article></div></section>
+
+  <section class="shot left" data-shot="saturn"><div class="stick"><article class="pane cut" data-bend>
+    <img src="art/court.webp" alt="The council chamber of the Galactic Federation" width="960" height="540" loading="lazy">
+    <h2>2067: someone files an appeal</h2>
+    <p>The Galactic Federation has already voted on Earth once, and decided it had nothing to offer. Then the leader of the Federation of Colonies stands up and points out that some of his people are human.</p>
+    <p class="see"><a data-page="varduc" href="#w-varduc">Varduc</a><a data-page="appeal" href="#w-appeal">The appeal</a><a data-page="galactic-federation" href="#w-galactic-federation">Galactic Federation</a></p>
+  </article></div></section>
+
+  <section class="shot right" data-shot="gate"><div class="stick"><article class="pane cut" data-bend>
+    <h2>The road was already there</h2>
+    <p>The Sethari built warpgates just outside Earth’s air, long ago, for moving things they had taken. Nobody ever took the gates down.</p>
+    <p class="see"><a data-page="warpgate" href="#w-warpgate">Warpgates</a><a data-page="sethari" href="#w-sethari">Sethari</a></p>
+  </article></div></section>
+
+  <section class="shot left" data-shot="pange"><div class="stick"><article class="pane cut" data-bend>
+    <h2>Pange Alpha</h2>
+    <p>Sixty days of quarantine. Then you choose: a condo near the city, or land with a small house to live in while you build a bigger one.</p>
+    <p class="see"><a data-page="pange-alpha" href="#w-pange-alpha">Pange Alpha</a><a data-page="colonial-works-authority" href="#w-colonial-works-authority">Who clears the land</a></p>
+  </article></div></section>
+
+  <section class="wide" id="people" data-shot="crew">
+    <h2>Who gets on, and who got left</h2>
+    <div class="crew" id="crew"></div>
+    <h3 class="then">The ones already there</h3>
+    <p class="hint">The <a data-page="clearing-crew" href="#w-clearing-crew">Clearing Crew</a> goes in first and makes the land safe to live on.</p>
+    <div class="crew few" id="clearing"></div>
+  </section>
+
+  <section class="wide" id="games" data-shot="games">
+    <h2>Multiple games, one universe</h2>
+    <div class="games">
+      <article class="game cut" data-bend>
+        <img src="art/cover.webp" alt="Carry On cover art: the Ark standing in its yard" loading="lazy">
+        <div><h3>Carry On</h3><p>A tactical game about the people who get out. You arrive with a second skin full of holes, sign a form, and end up on Sarge’s squad: four people, cover, flanking, and choices that are still there at the ramp.</p>
+        <p class="state">In development</p><p class="see"><a data-page="carry-on" href="#w-carry-on">Carry On</a><a data-page="alignment" href="#w-alignment">How squads bond</a></p></div>
+      </article>
+      <article class="game cut" data-bend>
+        <img src="art/cargo.webp" alt="Three comic panels: the ships leave Earth, two prisoners in chains watch them go, and the prisoners force open a hatch" loading="lazy">
+        <div><h3>We Were Never Cargo</h3><p>A ship game about the people who were left. Earth went without its prisoners, so they took an unfinished transport and went anyway. Keep the air on, feed everyone, raise children, and never let anyone call you a manifest again.</p>
+        <p class="state">In development</p><p class="see"><a data-page="we-were-never-cargo" href="#w-we-were-never-cargo">We Were Never Cargo</a><a data-page="gorf" href="#w-gorf">Gorf</a></p></div>
+      </article>
+      <article class="game cut" data-bend>
+        <img src="art/habitable.webp" alt="Mostly Habitable cover art: a grinning pilot shows off a half-green, half-burning planet" loading="lazy">
+        <div><h3>Mostly Habitable</h3><p>A planet game. Evolve life, turn a dead world into a living one, then rewind it and seed the galaxy with what you learned.</p>
+        <p class="state">Out now, free in your browser</p><p class="see"><a href="https://rookiegamers.com/play/eco-terraist" target="_blank" rel="noopener">Play Mostly Habitable</a><a data-page="mostly-habitable" href="#w-mostly-habitable">Read about it</a></p></div>
+      </article>
+      <article class="game bare cut" data-bend>
+        <div><h3>New Tennessee</h3><p>The next one after that. Same universe, new ground.</p>
+        <p class="state">Planned</p><p class="see"><a data-page="new-tennessee" href="#w-new-tennessee">New Tennessee</a></p></div>
+      </article>
+      <article class="game master cut" data-bend>
+        <img src="art/pange.webp" alt="Pange Alpha seen from orbit" loading="lazy">
+        <div><h3>The open world</h3><p>This is the one all the others are for. One open world with trade, alignments and a working economy, the way Wayward Souls had them. Every game above helps pay for it.</p>
+        <p class="state">The master game, planned</p><p class="see"><a data-page="the-open-world" href="#w-the-open-world">The open world</a><a data-page="wayward-souls" href="#w-wayward-souls">Where it started</a></p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wide" id="designs" data-shot="games">
+    <h2>From concept to current</h2>
+    <p class="hint">Pick one and see the design at every stage.</p>
+    <div class="who" id="who" role="group" aria-label="Designs"></div>
+    <ol class="stages" id="stages" aria-live="polite"></ol>
+  </section>
+
+  <section class="wide" id="wayward-souls" data-shot="past">
+    <div class="past">
+      <div class="lead">
+        <h2>Were you here before?</h2>
+        <p>Before all this it was Wayward Souls: a message board, a wiki, and a character you spent far too long on. If you wore one of these badges, pick it up again.</p>
+      </div>
+      <div class="badges" id="badges" role="group" aria-label="Wayward Souls badges"></div>
+      <div class="match cut" id="match" data-bend aria-live="polite"></div>
+    </div>
+    <div class="began cut" data-bend>
+      <h3>It began as a dream</h3>
+      <ol>
+        <li><strong>1997</strong><p>A sixteen-year-old dreams that everyone is being evacuated off Earth into a giant ark ship, wakes up, and writes it down. The short story becomes a book, then more stories and more books.</p></li>
+        <li><strong>2002</strong><p>The universe goes online as Wayward Souls, and other people move in.</p></li>
+        <li><strong>2011</strong><p>The game closes after nine years. The universe stays where it always was, in its author’s head.</p></li>
+        <li><strong>2023</strong><p>Work starts again. It becomes Shots in the Void, and the ark is still leaving.</p></li>
+      </ol>
+      <p class="see"><a data-page="how-it-began" href="#w-how-it-began">How it began</a></p>
+    </div>
+    <div class="film" id="film"></div>
+  </section>
+
+  <section id="wiki" data-shot="wiki" aria-label="Wiki"></section>
+</main>
+
+<footer><p>Shots in the Void is made by Bruce Young.</p><p><a href="#top">Back to the Sun</a></p></footer>
+<div id="card" class="cut" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
