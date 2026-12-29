@@ -73,7 +73,14 @@ From the 1950s on, women were [Abductions|taken]. Some were returned with a gap 
 
 It was allowed. That is the worst part of it. See [The pact].
 
+## Why it had to be Earth
+The [Pthylane] tried the obvious people first. The [Terran] sat on the same council, they were human in all but one small detail, and nothing whatever came of it. Every attempt failed.
+
+[Humans] carry a little Neanderthal in them, from the people who were already living on [Earth] when the runaways landed. Terrans call that a stain. It is also the only difference between the line that could give the Pthylane children and the line that could not.
+
 ## What they look like
+{{art/g/half-pthylane-7.webp|Five of them, and no two with the same scalp.}}
+
 - A head larger than a human’s and smaller than a Pthylane’s, and bald
 - Large, solid black eyes
 - A nose like a human’s. This is the quickest way to tell them from a full Pthylane
@@ -82,6 +89,12 @@ It was allowed. That is the worst part of it. See [The pact].
 - The men can grow a beard. [Varduc]’s is the best known in the galaxy
 
 With no hair to style, many of them tattoo their scalps instead: rows of dots, lines that swell toward the back, patterns like stained glass. It is the first thing they get to decide about themselves, and they take it seriously.
+
+It is only ever decoration. There is no rank in it and no family code, however often strangers ask. [Varduc] wears rows of dots with a few points of faint light among them. [Undara] wears diamonds and fine lines. [Dink] and [Donk] are twins, and theirs don’t match either.
+
+The purple coats aren’t a costume of the people. They are court clothes, and they belong to the [Consilium].
+
+{{art/g/half-pthylane-5.webp|Heads, hands and proportions.}}
 
 ## A people that cannot stand still
 Their own line does not hold. When two half-Pthylane have children, those children are a little more human, and theirs more human again, until nothing else is left to find. When one has children with a full Pthylane, the odds of something going badly wrong are high.
@@ -92,6 +105,11 @@ So every generation needs somebody new, and there is always a reason for one mor
 
 ## Where they live
 Off-world, all of them. None are hiding on [Earth]. When Earth’s leaders walk into [first contact] and meet Varduc, they are looking at their own signature, and only some of them know it.
+
+## Two halves, no rule
+There is no half-Pthylane way to think. It is the thing outsiders get wrong most often. [Varduc] holds on to his mother. [Undara] would hand that half back if there were a counter for it. The twins have never given it a thought, being busy.
+
+What they share is the experience of being looked at by two peoples and claimed by neither.
 
 They have no seat on the council of the [Galactic Federation]. The seat belongs to the Pthylane, and the Pthylane do not count them. Many found their way to the [Federation of Colonies], which counts everybody.
 
@@ -128,13 +146,22 @@ Then they made sure it would stop there. Every Vatkin is sterile. Nobody would e
 People take that last one for stupidity, and people are wrong. A Vatkin nobody ever taught is still the first in the room to know which door is locked, who is lying, and what the ceiling will do. They learned the things that kept them alive.
 
 ## What they are like
-- About 7'3 on average, and almost never under 6'10. Men and women both
+{{art/g/vatkin-10.webp|Four Vatkin, dressed as themselves.}}
+
+- From 6'5 to 7'2, men and women both. [Demo] is 7'3 and will tell you that he is an inch over the limit
 - Packed with muscle that is useful first and impressive second
 - Hard to poison, quick to heal, and happy on very little sleep
 - Loyal to the pack above everything. It was the only thing they had that could not be taken off them
 - Not fond of authority. They have met it
 
 Scars are not hidden. They are more likely to be pointed at.
+
+## Copies, but not the same
+People expect one face, over and over. There isn’t one. They came out of the vats in every shade of skin, with different jaws, different noses and different tempers. What they share is the frame: heavy shoulders, thick neck, enormous hands, and not one hair.
+
+The women are built to the same order as the men. Nobody ran a smaller line. There are no small Vatkin and no frail ones, because nobody was paying for those.
+
+{{art/g/vatkin-8.webp|The build, and the tag on the back of the head.}}
 
 ## After the gates opened
 The [Federation of Colonies] broke open the mining system of [Aesorta III] and brought out everyone who was alive. That was the day there started to be Vatkin, and not just stock.
@@ -143,8 +170,17 @@ What do you do on the first day nobody owns you? A great many of them went and b
 
 It sounds like a joke, and they tell it as one. But a person who was made to look like all the others, with a number for a name, will put real thought into a coat. Wigs, hats, rings, gold teeth, ink over the tag: a Vatkin was not born with a self, so each of them builds one, on purpose, and usually loud.
 
+## The next generation
+There isn’t one. That is the part nobody jokes about.
+
+They are free, and they are sterile, and those two facts sit badly together. The only way there has ever been to make a Vatkin is the way they were made.
+
 ## Where they went
-Freedom did not come with a job. Most drifted to what they knew: labor crews, hauling, demolition. Some drifted to people who pay well for somebody seven feet tall, and there are Vatkin in most of the gangs and syndicates worth naming. A few turned out to be leaders, and those are not forgotten.
+Freedom did not come with a job. Most drifted to what they knew: labor crews, hauling, demolition. Some drifted to people who pay well for somebody seven feet tall, and there are Vatkin in most of the gangs and syndicates worth naming. Some put on a uniform, this time because they had asked to. A few turned out to be leaders, and those are not forgotten.
+
+[Kyv] and [Demo] came out of the same kind of vat. One has a seat at court and a coat that frightens people. The other has a hammer, a wage and a lunch break. Both will tell you that they got the better deal.
+
+The council of the [Galactic Federation] has no chair for them. Varduc’s court does, and Kyv is generally sitting on it sideways.
 
 ## People to know
 - [Kyv], Tribune of the [Consilium]. Fur coat, gold and diamond grill, fangs. Blood brother to [Varduc] in everything but blood
@@ -215,6 +251,20 @@ They were [Terran], or partly Terran: families whose blood had been declared imp
 
 It worked. Within a few generations it was a story about a garden. They had children with the people already living there, and those children are everybody you have ever met. It is why there is no missing link: it was never missing, it landed. See [The Leaving].
 
+## One small difference
+Side by side, a human and a [Terran] are almost the same, gene for gene. What we have and they don’t is a little Neanderthal, from the people who were here first.
+
+Terrans call it an impurity, and they mean it as an insult. It is also the reason that the [Pthylane] came to [Earth] and not to them. See [Half-Pthylane].
+
+## What we look like
+{{art/g/human-5.webp|Every age, every shade, every haircut.}}
+
+Like that. Any height, any color, any shape, any hair or none. It strikes the rest of the galaxy as untidy. A Terran crowd looks like one family. A human crowd looks like a bus.
+
+{{art/g/human-3.webp|Proportions, faces and hands.}}
+
+The [second skin] isn’t part of us, though a few visitors have thought so. It is what you wear on Earth to get to work alive. On [Pange Alpha] you can take it off, and people put on whatever they like.
+
 ## What has been done to us
 For a world that thought it was alone, Earth has had a lot of visitors.
 
@@ -237,6 +287,29 @@ Nobody asked. [Varduc]’s whole case at the hearing rests on that.
 
 ## Humans who are not from Earth
 They exist. [Saro] is one. The Pthylane kept human lines in their [birthing pods], for the genes, and some of the people grown there walked away and joined the [Federation of Colonies] long before anyone on Earth knew there was one.
+
+Being born off Earth doesn’t make you anything else. Saro isn’t a Terran, and she isn’t half of anything. She is human, and she’d like a cat.
+
+## The last years on Earth
+- **[2052]**: a brown dwarf is found on its way here, with twenty-seven years to go. The people who know it say nothing. They talk about adaptation, new infrastructure and Mars
+- **2055 to 2056**: [The leak]. Everybody learns the date, and how few seats there are. The workers who build the [Arks] work out what they’re worth, and ask for places on board
+- **[2057]**: the Stage. Pardons, martial law, and a promise
+- **2057 to 2067**: ten years of building. Earth still has no way to move more than a sliver of its people
+- **[2067]**: the [Appeal]. The [Terran] abstain, which is the nearest they have come to kindness, and [Varduc] walks out with the use of the [Warpgate|warpgates]
+- **About 2072**: the last safe year to move billions
+- **[2079|Extinction event]**: impact
+
+## On Pange Alpha
+They arrive by region, all at once, and they don’t agree about anything. Marines and card dealers, welders and grandmothers, people who built the ship and people who were carried on to it. There has never been one kind of human, and there isn’t one there.
+
+## People to know
+- [Sarge], once a Marine and then LAPD SWAT, who goes first through the door
+- [Briggs], who flies the drones
+- [Lamar], a sniper who would sooner talk about anime
+- [Nurse Alex], from Venezuela, who has patched up worse than you
+- [Sanguina], from Mexico, who takes contracts
+- [Broc], out on work release, who should not be left alone with chemicals
+- [Saro], Prefect of the [Consilium], who has never seen Earth
 
 ## Classes open to them
 All eight. Nobody else can say that.`,
@@ -393,7 +466,7 @@ From 2002 to 2011 the insects of this universe were the [Gorflaxian|Gorflaxians]
 
 'Synth': `Machines that woke up, and would like you to stop calling it a malfunction.
 
-A Synth is a self-aware android. They are made with great precision out of parts that can be swapped, and most of them are calm, exact and very hard to impress. In formal company they are the Syntherian.
+A Synth is a self-aware android. They are made with great precision out of parts that can be swapped, and most of them are calm, exact and very hard to impress. *Synth* is what everybody says. The full name of the people is Syntherian, and you use it in court, in contracts, and when you owe one an apology.
 
 {{art/g/ayana-1.webp|[Ayana], Notarius of the Consilium.}} {{art/g/selee-1.webp|[Selee], who leads the Clearing Crew.}}
 
@@ -404,6 +477,11 @@ The question took years, and it was a simple one. If a thing knows that it exist
 
 They say *built alive* the way other people say *born*.
 
+## What they are not
+- **Not equipment.** A loader is a machine. It doesn’t mind being switched off. A Synth does
+- **Not a human with parts.** Someone with a metal arm is a person who has lost an arm. A Synth was never anything else. The hardware is not worn, it is them
+- **Not one mind.** Nothing connects them. Two Synths in a room will disagree in complete sentences
+
 ## What they are like
 - Precise. A Synth does not say “about”
 - Modular. [Selee]’s right arm folds back and becomes an ion cannon
@@ -411,7 +489,18 @@ They say *built alive* the way other people say *born*.
 - Tireless. They do not get bored on watch
 - Very different from one another. People who have met one Synth have met one Synth
 
-They can look like anything their maker had in mind, or like anything they have chosen since. Ayana’s skin is very dark and her eyes glow a light blue. Selee’s hair is light.
+They can look like anything their maker had in mind, or like anything they have chosen since. Ayana’s skin is very dark and her eyes glow a light blue. Selee’s hair is light. There are Synths with silver in their hair, Synths with no hair, and Synths you would pass in the street without a second look.
+
+{{art/g/synth-4.webp|Two Synths. Look for the seam at the jaw and the light at the temple.}}
+
+If you want to be sure, look at the jaw, the temple and the wrist. There is usually a fine seam, and sometimes a thread of light in it. Some cover it. Some have it polished.
+
+{{art/g/synth-1.webp|Faces, hands and clothes.}}
+
+## What they do
+Whatever they choose. That was the point of the whole argument. [Ayana] keeps the record at court. [Selee] leads a crew in the mud and takes a bounty now and then. Neither was built for it.
+
+As a rule they are at their best with hardware, which is to say with themselves. A Synth [Engineer] understands the drone from the inside. A Synth [Scout] has the sensors built in. A Synth [Medic] won’t hold your hand: it is precise surgery, nanites, and a very steady grip.
 
 ## What they cannot do
 They cannot be [Psionic|Psionics] or [Symbologist|Symbologists]. The first needs a living mind to push with and the second needs living skin to write on. It is the only thing you will hear a Synth call unfair.

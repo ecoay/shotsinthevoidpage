@@ -287,7 +287,7 @@ Against saving [Earth] the first time. The second time they change sides. See [A
 'Vatkin': `
 ## The details
 - A cloned people. Every one of them is bald and sterile
-- Huge: about 7'3 on average, never under 6'10, and packed with muscle. [Demo] is 7'3 and [Kyv] is 6'11
+- Huge: 6'5 to 7'2, and packed with muscle. [Demo] is 7'3 and [Kyv] is 6'11
 - Bred as slave labor, so most never had any schooling
 - Kyv was enslaved in the mines of [Aesorta III]
 - There are no Vatkin in [We Were Never Cargo]
@@ -306,7 +306,7 @@ Against saving [Earth] the first time. The second time they change sides. See [A
 - If you remember the [Cyborg|cyborgs] of [Wayward Souls], start here
 - [Selee]'s right arm turns into an ion cannon
 - [Ayana] records everything she sees, and the record is treated as the truth
-- Also called Syntherian
+- Full name: Syntherian. Synth is the short form
 
 ## Classes open to them
 [Combatant], [Enforcer], [Scout], [Engineer], [Medic] and [Saboteur].`,

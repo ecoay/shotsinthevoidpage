@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { clean, slugify } from './src/wiki-core.js';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
-const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', webp: 'image/webp', png: 'image/png', woff2: 'font/woff2', json: 'application/json' };
+const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', ico: 'image/x-icon', woff2: 'font/woff2', json: 'application/json' };
 
 export async function start({ port = 4870, host = '127.0.0.1', data = path.join(ROOT, 'data') } = {}) {
   const dir = path.join(data, 'pages'), hist = path.join(data, 'history');

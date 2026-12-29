@@ -213,7 +213,7 @@ If you played [Wayward Souls], you knew them as the [Phylon-H].`, { aliases: ['H
 P('Vatkin', 'Species', `Big, strong and rarely quiet. [Kyv] was a mining slave before he was a Tribune, and [Demo] clears land on [Pange Alpha].
 
 If you played [Wayward Souls], you knew them as Clones.`, { aliases: ['Vatkins'], image: 'art/p-demo.webp' });
-P('Synth', 'Species', `Self-aware androids. Their movement for recognition is [Built Alive]. [Ayana] once led it and now keeps the record at [Varduc]'s court. [Selee] runs clearing crews.`, { aliases: ['Syntherian'] });
+P('Synth', 'Species', `Self-aware androids. Their movement for recognition is [Built Alive]. [Ayana] once led it and now keeps the record at [Varduc]'s court. [Selee] runs clearing crews.`, { aliases: ['Syntherian', 'Syntherians'], image: 'art/p-synth.webp' });
 P('Siart', 'Species', `One people, two shapes. On its own a Siart is a drifter: four wings of light round a bright center, trailing fine threads. In a host it can be a small blue creature with enormous eyes, or a wolf, or a bear.
 
 They began in the oceans and now live on worlds without number. They watch, they remember, and they trade in what they know. They were the only ones who voted to save [Earth] the first time.
@@ -626,6 +626,11 @@ const lose = (t, ...gone) => { const p = page(t); p.aliases = (p.aliases || []).
 lose('Pthylane', 'Phylon'); lose('Half-Pthylane', 'Half-Phylon', 'Half Phylon'); lose('Alorian', 'Alherain', 'Al-Harain'); lose('Pange Alpha', 'New Pange', 'New Pangaea'); lose('Demo', 'Nicodemus');
 page('Phylon-H').aliases = ['Half-Phylon', 'Half Phylon']; page('Vatkin').aliases = ['Vatkins']; page('The first Nicodemus').aliases = ['Nicodemus'];
 page('2057').aliases = [...(page('2057').aliases || []), 'Martial law'];
+page('Human').image = 'art/p-human.webp';
+page('Human').facts.push(['Height', 'Any'], ['Descended from', '[Terran] settlers and the people already on [Earth]'], ['At Varduc’s court', '[Saro]'], ['Seat on the council', 'None'], ['Playable', 'Yes']);
+page('Half-Pthylane').facts.push(['Descended from', '[Pthylane] and [human] parents'], ['Born', 'Off Earth, all of them'], ['At Varduc’s court', '[Varduc] and [Undara]'], ['Seat on the council', 'None of their own'], ['Playable', 'Yes']);
+page('Vatkin').facts.push(['Height', "6'5 to 7'2"], ['Descended from', 'Cloned from [Terran] stock'], ['Hair', 'None'], ['Children', 'None. They were made sterile'], ['At Varduc’s court', '[Kyv]'], ['Seat on the council', 'None'], ['Playable', 'Yes']);
+page('Synth').facts.push(['Full name', 'Syntherian'], ['What they are', 'Self-aware people, built and not born'], ['At Varduc’s court', '[Ayana]'], ['Seat on the council', 'None'], ['Playable', 'Yes']);
 page('Pthylane').facts.push(['On Earth they are called', 'The Greys']); page('Sethari').facts.push(['On Earth they are called', 'Reptilians, and once, gods']); page('Siart').facts.push(['On Earth they are called', 'The Blues']);
 for (const [now, today, then, first] of names) for (const t of [now, then]) {
   const f = page(t).facts, at = f.find(x => x[0] === 'Name today'), link = (p, n) => p === n ? `[${p}]` : `[${p}|${n}]`;

@@ -478,6 +478,11 @@ export default {
    "Second generation, 3D model"
   ],
   [
+   "art/g/demo-3.webp",
+   "Full figure, made for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
    "art/g/demo-1.webp",
    "Character sheet",
    "New generation, game art"
@@ -576,9 +581,34 @@ export default {
    "From the original game"
   ],
   [
+   "art/g/vatkin-7.webp",
+   "Graphite concept sketches",
+   "Concept art, charcoal and graphite"
+  ],
+  [
+   "art/g/vatkin-8.webp",
+   "Technical sheet",
+   "Concept art, pencil and pen"
+  ],
+  [
+   "art/g/vatkin-9.webp",
+   "3D render",
+   "New generation, 3D model"
+  ],
+  [
    "art/g/kyv-1.webp",
    "Kyv, full figure for the 3D model",
    "New generation, 3D model"
+  ],
+  [
+   "art/g/demo-3.webp",
+   "Demo, full figure for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/vatkin-10.webp",
+   "Game art sheet",
+   "New generation, game art"
   ],
   [
    "art/g/demo-1.webp",
@@ -709,6 +739,36 @@ export default {
    "3D render, brother and sister"
   ],
   [
+   "art/g/half-pthylane-4.webp",
+   "Graphite concept sketches",
+   "Concept art, charcoal and graphite"
+  ],
+  [
+   "art/g/half-pthylane-5.webp",
+   "Technical sheet",
+   "Concept art, pencil and pen"
+  ],
+  [
+   "art/g/half-pthylane-6.webp",
+   "3D render",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/varduc-2.webp",
+   "Varduc, full figure for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/undara-2.webp",
+   "Undara, full figure for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/half-pthylane-7.webp",
+   "Game art sheet",
+   "New generation, game art"
+  ],
+  [
    "art/g/varduc-1.webp",
    "Varduc",
    "New generation, game art"
@@ -775,6 +835,11 @@ export default {
    "3D render, brother and sister"
   ],
   [
+   "art/g/varduc-2.webp",
+   "Full figure, made for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
    "art/g/varduc-1.webp",
    "Character sheet",
    "New generation, game art"
@@ -785,6 +850,11 @@ export default {
    "art/g/pthylane-3.webp",
    "The original render of Varduc and his sister Undara",
    "3D render, brother and sister"
+  ],
+  [
+   "art/g/undara-2.webp",
+   "Full figure, made for the 3D model",
+   "New generation, 3D model"
   ],
   [
    "art/g/undara-1.webp",
@@ -831,6 +901,11 @@ export default {
  ],
  "ayana": [
   [
+   "art/g/ayana-2.webp",
+   "Full figure, made for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
    "art/g/ayana-1.webp",
    "Character art",
    "New generation, game art"
@@ -873,6 +948,31 @@ export default {
    "From the original game"
   ],
   [
+   "art/g/synth-1.webp",
+   "Graphite concept sketches",
+   "Concept art, charcoal and graphite"
+  ],
+  [
+   "art/g/synth-2.webp",
+   "Technical sheet",
+   "Concept art, pencil and pen"
+  ],
+  [
+   "art/g/synth-3.webp",
+   "3D render",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/ayana-2.webp",
+   "Ayana, full figure for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/synth-4.webp",
+   "Game art sheet",
+   "New generation, game art"
+  ],
+  [
    "art/g/selee-1.webp",
    "Selee",
    "New generation, game art"
@@ -888,6 +988,31 @@ export default {
    "art/g/human-1.webp",
    "The original Human",
    "Second generation, 3D model"
+  ],
+  [
+   "art/g/human-2.webp",
+   "Graphite concept sketches",
+   "Concept art, charcoal and graphite"
+  ],
+  [
+   "art/g/human-3.webp",
+   "Technical sheet",
+   "Concept art, pencil and pen"
+  ],
+  [
+   "art/g/human-4.webp",
+   "3D render",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/saro-2.webp",
+   "Saro, full figure for the 3D model",
+   "New generation, 3D model"
+  ],
+  [
+   "art/g/human-5.webp",
+   "Game art sheet",
+   "New generation, game art"
   ],
   [
    "art/g/sarge-1.webp",
@@ -915,6 +1040,11 @@ export default {
   ]
  ],
  "saro": [
+  [
+   "art/g/saro-2.webp",
+   "Full figure, made for the 3D model",
+   "New generation, 3D model"
+  ],
   [
    "art/g/saro-1.webp",
    "Character sheet",
